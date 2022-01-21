@@ -5,7 +5,7 @@
 
 **Note Taker:** Michael
 
-#### Items to Discuss:
+#### Items to Discuss
 -   Introductions, 
 - 	Technologies to use, 
 -   Roles, 
@@ -34,7 +34,7 @@ Zi Hao Tan | Will record meeting 1. | N/A |
 **Meeting Purpose:** ....
 
 **Note Taker:** Matthew
-#### Items to Discuss:
+#### Items to Discuss
 -   ...
 -   ...
 -   ...
