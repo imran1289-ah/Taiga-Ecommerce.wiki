@@ -16,9 +16,9 @@ People who attended:
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will work on.. | N/A |
+Imran Ahmed | Worked on creating the repository. | N/A |
 Julian Aloise | Will work on.. | N/A |
-Michael Djabauri | Will work on.. | N/A |
+Michael Djabauri | Will work on meeting minutes 1.| N/A |
 Matthew Faigan | Will work on.. | N/A |
 Sabari Krishna Orakkan | Will work on.. | N/A |
 Siming Shen | Will work on.. | N/A |
