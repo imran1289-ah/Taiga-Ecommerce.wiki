@@ -1,7 +1,9 @@
 ## Meeting 1, Jan 21
 **Meeting Date/Time:** Friday January 21, 11:30 am
+
 **Meeting Purpose:** Team introduction, get to know technologies used 
-**Note Taker:** note_taker  
+
+**Note Taker:** Michael
 
 #### Items to Discuss:
 - 	Technologies to use, 
