@@ -19,7 +19,7 @@ Julian Aloise | Will work on one of the 4 user stories to do for sprint 1 (Due n
 Michael Djabauri | Will work on meeting minutes 1. Will work on one of the 4 user stories to do for sprint 1 (Due next meeting). Will send email to TA with questions. | Michael will be the designated person to communicate with TA and professor.|
 Matthew Faigan | Will work on the set up of the project/ express + templates| Matthew will be working on the backend throughout the project |
 Sabari Krishna Orakkan | Will work on one of the 4 user stories to do for sprint 1 (Due next meeting). | N/A |
-Siming Shen | Will work on one of the 4 user stories to do for sprint 1 (Due next meeting). | N/A |
+Siming Shen | Will work on one of the 4 user stories to do for sprint 1 (Due next meeting). | Siming will be working on the front end of this project |
 Zi Hao Tan | Will record and upload meeting 1 (Due next meeting). | N/A |
 
 #### Other Notes & Information
