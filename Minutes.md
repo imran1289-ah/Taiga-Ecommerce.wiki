@@ -20,7 +20,7 @@ Michael Djabauri | Will work on meeting minutes 1. Will work on one of the 4 use
 Matthew Faigan | Will work on the set up of the project/ express + templates| Matthew will be working on the backend throughout the project |
 Sabari Krishna Orakkan | Will work on one of the 4 user stories to do for sprint 1. | N/A |
 Siming Shen | Will work on one of the 4 user stories to do for sprint 1. | N/A |
-Zi Hao Tan | Will record meeting 1. | N/A |
+Zi Hao Tan | Will record and upload meeting 1. | N/A |
 
 #### Other Notes & Information
 - Technologies used will be: (Javascript, Node for backend, React for frontend, HTML, CSS, Bootstrap, and maybe others)
@@ -46,7 +46,7 @@ Zi Hao Tan | Will record meeting 1. | N/A |
 Imran Ahmed | | N/A |
 Julian Aloise | | N/A |
 Michael Djabauri | | N/A |
-Matthew Faigan | | N/A |
+Matthew Faigan |  Will work on meeting minutes 2. | N/A |
 Sabari Krishna Orakkan | | N/A |
 Siming Shen | | N/A |
 Zi Hao Tan | | N/A |
