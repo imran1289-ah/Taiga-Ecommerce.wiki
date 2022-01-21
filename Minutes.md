@@ -27,3 +27,32 @@ Zi Hao Tan | Will record meeting 1. | N/A |
 - Possible future roles will include: (Responsible for front-end, responsible for backend, tester, UX/UI designer)
 - We will ask the TA if the user stories are for Sprint 1 or for the final version of the project.
 - Everyone will review technologies used
+
+## Meeting 2, Jan 28
+**Meeting Date/Time:** Friday January 28, 11:30 am
+
+**Meeting Purpose:** ....
+
+**Note Taker:** Matthew
+#### Items to Discuss:
+-   ...
+-   ...
+-   ...
+-   ...
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | | N/A |
+Julian Aloise | | N/A |
+Michael Djabauri | | N/A |
+Matthew Faigan | | N/A |
+Sabari Krishna Orakkan | | N/A |
+Siming Shen | | N/A |
+Zi Hao Tan | | N/A |
+
+#### Other Notes & Information
+-   ...
+-   ...
+-   ...
+-   ...
