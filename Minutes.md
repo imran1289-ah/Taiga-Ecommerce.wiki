@@ -3,15 +3,11 @@
 **Meeting Purpose:** Team introduction, get to know technologies used 
 **Note Taker:** note_taker  
 
-#### Attendees
-People who attended:
-- 	Imran Ahmed, 
--   Julian Aloise, 
--   Michael Djabauri, 
--   Matthew Faigan, 
--   Sabari Krishna Orakkan, 
--   Siming Shen, 
--   Zi Hao Tan
+#### Items to Discuss:
+- 	Technologies to use, 
+-   Roles, 
+-   Introductions, 
+-   Get Familiar with GitHub, 
 
 #### Work and Progress
  Who|Item| Notes |
