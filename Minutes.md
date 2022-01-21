@@ -9,7 +9,7 @@
 -   Introductions, 
 - 	Technologies to use, 
 -   Roles, 
--   Get Familiar with GitHub, 
+-   Get Familiar with GitHub 
 
 #### Work and Progress
  Who|Item| Notes |
