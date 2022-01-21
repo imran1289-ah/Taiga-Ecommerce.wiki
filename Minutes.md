@@ -6,9 +6,9 @@
 **Note Taker:** Michael
 
 #### Items to Discuss:
+-   Introductions, 
 - 	Technologies to use, 
 -   Roles, 
--   Introductions, 
 -   Get Familiar with GitHub, 
 
 #### Work and Progress
