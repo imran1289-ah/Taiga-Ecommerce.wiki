@@ -12,13 +12,16 @@
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Worked on creating the repository. | N/A |
-Julian Aloise | Will work on.. | N/A |
-Michael Djabauri | Will work on meeting minutes 1.| N/A |
-Matthew Faigan | Will work on.. | N/A |
-Sabari Krishna Orakkan | Will work on.. | N/A |
-Siming Shen | Will work on.. | N/A |
-Zi Hao Tan | Will work on.. | N/A |
+Imran Ahmed | Worked on creating the repository. Will look into branch protection| N/A |
+Julian Aloise | Will work on one of the 4 user stories to do for sprint 1. | N/A |
+Michael Djabauri | Will work on meeting minutes 1. Will work on one of the 4 user stories to do for sprint 1. | Michael will be the designated person to communicate with TA and professor.|
+Matthew Faigan | Will work on the set up of the project/ express + templates| Matthew will be working on the backend throughout the project |
+Sabari Krishna Orakkan | Will work on one of the 4 user stories to do for sprint 1. | N/A |
+Siming Shen | Will work on one of the 4 user stories to do for sprint 1. | N/A |
+Zi Hao Tan | Will record meeting 1. | N/A |
 
 #### Other Notes & Information
-N/A
+- Technologies used will be: (Javascript, Node for backend, React for frontend, HTML, CSS, Bootstrap, and maybe others)
+- Possible future roles will include: (Responsible for front-end, responsible for backend, tester, UX/UI designer)
+- We will ask the TA if the user stories are for Sprint 1 or for the final version of the project.
+- Everyone will review technologies used
