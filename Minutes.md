@@ -31,7 +31,9 @@ Zi Hao Tan | Will record and upload meeting 1 (Due next meeting). | N/A |
 ## Meeting 2, Jan 28
 **Meeting Date/Time:** Friday January 28, 11:30 am
 
-**Meeting Purpose:** ....
+**Meeting Purpose:** 
+  - Go over the excel grading scheme and check if we have all of the required stuffs 
+  - ....
 
 **Note Taker:** Matthew
 #### Items to Discuss
