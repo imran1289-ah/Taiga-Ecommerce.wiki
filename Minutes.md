@@ -32,29 +32,26 @@ Zi Hao Tan | Will record and upload meeting 1 (Due next meeting). | N/A |
 **Meeting Date/Time:** Friday January 28, 11:30 am
 
 **Meeting Purpose:** 
-  - Go over the excel grading scheme and check if we have all of the required stuffs 
-  - ....
+  - Go over the excel grading scheme and check if we meet all the grading criteria
+  - Decide on tasks for the remainder of sprint 1
 
 **Note Taker:** Matthew
 #### Items to Discuss
--   Need someone to work on the home page of Wiki.
--   ...
--   ...
--   ...
+-   Grading criteria spreadsheet
+-   Sprint requirements document
+-   Setup of projects
 
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
 Imran Ahmed | | N/A |
-Julian Aloise | | N/A |
-Michael Djabauri | | N/A |
+Julian Aloise | Will write the fourth user story for sprint 1. | Should be about customers being able to search & filter items |
+Michael Djabauri | Will update roles & responsibilities of each member in the project README | N/A |
 Matthew Faigan |  Will work on meeting minutes 2. | N/A |
 Sabari Krishna Orakkan | | N/A |
 Siming Shen | | N/A |
-Zi Hao Tan | | N/A |
+Zi Hao Tan | Will create the cover page for sprint 1. | Will also add cover page to Project Reports folder, and meeting recordings from today |
 
 #### Other Notes & Information
--   ...
--   ...
--   ...
--   ...
+-   Sabari is responsible for next meeting's minutes.
+-   Moved creation of basic frontend/backend projects to sprint 2 milestone.
