@@ -60,10 +60,10 @@ Zi Hao Tan | Will create the cover page for sprint 1. | Will also add cover page
 **Meeting Date/Time:** Tuesday February 1, 11:30 am
 
 **Meeting Purpose:**
-  -Make an initial draft on basic data that needs to be stored
-  -API functionalities
-  -Database to be used
-  -Sprint 2 deliverables
+  - Make an initial draft on basic data that needs to be stored
+  - API functionalities
+  - Database to be used
+  - Sprint 2 deliverables
 
 **Note Taker:** Sabari Krishna
 
