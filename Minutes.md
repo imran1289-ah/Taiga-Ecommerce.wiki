@@ -56,8 +56,8 @@ Zi Hao Tan | Will create the cover page for sprint 1. | Will also add cover page
 -   Sabari is responsible for next meeting's minutes.
 -   Moved creation of basic frontend/backend projects to sprint 2 milestone.
 
-##Meeting 3, Feb 1
-** Meeting Date/Time:** Tuesday February 1, 11:30 am
+## Meeting 3, Feb 1
+**Meeting Date/Time:** Tuesday February 1, 11:30 am
 
 **Meeting Purpose:**
   -Make an initial draft on basic data that needs to be stored
