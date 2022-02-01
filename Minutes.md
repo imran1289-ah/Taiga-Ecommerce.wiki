@@ -55,3 +55,37 @@ Zi Hao Tan | Will create the cover page for sprint 1. | Will also add cover page
 #### Other Notes & Information
 -   Sabari is responsible for next meeting's minutes.
 -   Moved creation of basic frontend/backend projects to sprint 2 milestone.
+
+##Meeting 3, Feb 1
+** Meeting Date/Time:** Tuesday February 1, 11:30 am
+
+**Meeting Purpose:**
+  -Make an initial draft on basic data that needs to be stored
+  -API functionalities
+  -Database to be used
+  -Sprint 2 deliverables
+
+**Note Taker:** Sabari Krishna
+
+#### Items to discuss
+- Discuss the potential endpoints, request and response data
+- Which database is to be used?
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Suggested ideas for the draft. | N/A |
+Julian Aloise | Suggested ideas for the draft.  | N/A |
+Michael Djabauri | Suggested ideas for the draft. | N/A |
+Matthew Faigan |  Made a draft on the basic functionalities and data that should be stored on the database | Will upload this draft to the repository |
+Sabari Krishna Orakkan | Suggested ideas for the draft. Will work on meeting minutes 3 | N/A |
+Siming Shen |Suggested ideas for the draft. | N/A |
+Zi Hao Tan | Suggested ideas for the draft.| N/A |
+
+
+#### Other Notes & Information
+- Front end will start working based on data sets stored in the database.
+- MongoDB will be used as database.
+- Everyone will review the draft 
+
+  
