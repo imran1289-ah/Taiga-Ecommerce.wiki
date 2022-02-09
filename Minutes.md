@@ -88,4 +88,36 @@ Zi Hao Tan | Suggested ideas for the draft.| N/A |
 - MongoDB will be used as database.
 - Everyone will review the draft 
 
+## Meeting 4, Feb 8
+**Meeting Date/Time:** Tuesday February 8, 11:30 am
+
+**Meeting Purpose:**
+  - Go over sprint 2 document and allocation of certain tasks in front end and back end 
+
+
+**Note Taker:** Imran Ahmed 
+
+#### Items to discuss
+- Allocate each task of sprint 2 
+- Allocate tasks to members in front end
+- Allocate tasks to members in back end
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Will Write the Plan for Sprint 3. Will work on the front end for the homepage. Will work on user authentication (backend) | N/A |
+Julian Aloise | N/A | N/A |
+Michael Djabauri | Will work on designing the login and register pages | N/A |
+Matthew Faigan |  Break down the user stories 1 and 2 into back end tasks  | N/A |
+Sabari Krishna Orakkan | N/A | N/A |
+Siming Shen | N/A | N/A |
+Zi Hao Tan | Will create the user stories as issues. Will allocate story points to user stories. | N/A |
+
+
+#### Other Notes & Information
+- User story 1 and user story 2 will be implemented
+
+  
+
+
   
