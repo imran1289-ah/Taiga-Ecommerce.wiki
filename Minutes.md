@@ -135,11 +135,11 @@ Zi Hao Tan | Will create the user stories as issues. Will allocate story points 
  Who|Item| Notes |
 ---- | ---- | ---- |
 Imran Ahmed | Will work on the front end for the homepage. Will work on product pages (front-end) | N/A |
-Julian Aloise | N/A | N/A |
+Julian Aloise | Will work on add/delete/edit product (back-end) | N/A |
 Michael Djabauri | Will work on designing the login and register pages (front-end) | N/A |
 Matthew Faigan |  Will work on the login and register pages (back-end) | N/A |
 Sabari Krishna Orakkan | Will work on the login and register pages (back-end) | N/A |
-Siming Shen | N/A | N/A |
+Siming Shen | Will work on add/delete/edit product (front-end)  | N/A |
 Zi Hao Tan | Will work on product pages (front-end) | N/A |
 
 
