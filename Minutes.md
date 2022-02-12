@@ -117,6 +117,35 @@ Zi Hao Tan | Will create the user stories as issues. Will allocate story points 
 #### Other Notes & Information
 - User story 1 and user story 2 will be implemented
 
+## Meeting 5, Feb 12
+**Meeting Date/Time:** Saturday February 12, 11:30 am
+
+**Meeting Purpose:**
+  - Finalize allocations of different tasks of two core features and responsibilities for sprint#2
+
+
+**Note Taker:** Zi Hao Tan
+
+#### Items to discuss
+- Allocate each task of sprint 2 
+- Allocate tasks to members in front end
+- Allocate tasks to members in back end
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Will work on the front end for the homepage. Will work on product pages (front-end) | N/A |
+Julian Aloise | N/A | N/A |
+Michael Djabauri | Will work on designing the login and register pages (front-end) | N/A |
+Matthew Faigan |  Will work on the login and register pages (back-end) | N/A |
+Sabari Krishna Orakkan | Will work on the login and register pages (back-end) | N/A |
+Siming Shen | N/A | N/A |
+Zi Hao Tan | Will work on product pages (front-end) | N/A |
+
+
+#### Other Notes & Information
+- User story 1 and user story 2 will be implemented
+
   
 
 
