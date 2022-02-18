@@ -148,5 +148,32 @@ Zi Hao Tan | Will work on product pages (front-end) | N/A |
 
   
 
+## Meeting 6, Feb 18
+**Meeting Date/Time:** Friday February 18, 12:15 pm
+
+**Meeting Purpose:**
+ - To touch bases on where everybody is at in their part of the project
+
+**Note Taker:** Julian Aloise
+
+#### Items to discuss
+ - Discussed if any issues/troubles occurred
+ - Spoke about acceptance test
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Will work on the front end for the homepage. Will work on product pages (front-end) | Work in progress. |
+Julian Aloise | Will work on add/delete/edit product (back-end) | Work in progress. |
+Michael Djabauri | Will work on designing the login and register pages (front-end) | Work in progress. |
+Matthew Faigan |  Will work on the login and register pages (back-end) | Completed. Helping with back-end. |
+Sabari Krishna Orakkan | Will work on the login and register pages (back-end) | Work in progress. |
+Siming Shen | Will work on add/delete/edit product (front-end)  | Work in progress. |
+Zi Hao Tan | Will work on product pages (front-end) | Work in progress. |
+
+
+#### Other Notes & Information
+ - Discussed Sprint 1 with TA (Shwetha)
+
 
   
