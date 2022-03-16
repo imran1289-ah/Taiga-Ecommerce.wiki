@@ -21,7 +21,7 @@ Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
 Zi Hao Tan | Will work on user story 3 with Imran | Will wait for Imran to finish user story 2 so that he can explain the process |
 
-## Meeting 9, Marc 9
+## Meeting 9, March 9
 **Meeting Date/Time:** Friday February 25, 12:00 pm (Around 20 minutes)
 
 **Meeting Purpose:**
@@ -36,10 +36,10 @@ Zi Hao Tan | Will work on user story 3 with Imran | Will wait for Imran to finis
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will work on the meeting minutes for meeting 9 | N/A |
+Imran Ahmed | Will work on the meeting minutes for meeting 9 | Will help Michael explain how to implement admin portal |
 Julian Aloise | N/A | N/A |
 Michael Djabauri | Will work on the admin portal to add/edit/delete users and adding to the cart functionalities | N/A |
-Matthew Faigan |  Will work on the testing | N/A |
+Matthew Faigan |  Will work on the testing | Make research on which software to use for testing |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
 Zi Hao Tan | Will work on acceptance tests | N/A |
