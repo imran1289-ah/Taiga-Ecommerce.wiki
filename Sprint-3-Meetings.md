@@ -21,8 +21,8 @@ Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
 Zi Hao Tan | Will work on user story 3 with Imran | Will wait for Imran to finish user story 2 so that he can explain the process |
 
-## Meeting 9, March 9
-**Meeting Date/Time:** Friday February 25, 12:00 pm (Around 20 minutes)
+## Meeting 8, March 9
+**Meeting Date/Time:** Wednesday March 9, 12:00 pm (Around 20 minutes)
 
 **Meeting Purpose:**
  - Additional Breakdown of the tasks to do for Sprint 3
@@ -43,3 +43,4 @@ Matthew Faigan |  Will work on the testing | Make research on which software to 
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
 Zi Hao Tan | Will work on acceptance tests | N/A |
+
