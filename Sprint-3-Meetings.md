@@ -39,8 +39,59 @@ Zi Hao Tan | Will work on user story 3 with Imran | Will wait for Imran to finis
 Imran Ahmed | Will work on the meeting minutes for meeting 9 | Will help Michael explain how to implement admin portal |
 Julian Aloise | N/A | N/A |
 Michael Djabauri | Will work on the admin portal to add/edit/delete users and adding to the cart functionalities | N/A |
-Matthew Faigan |  Will work on the testing | Make research on which software to use for testing |
+Matthew Faigan |  Will work on the testing | Will Make researches during the weekend on which software to use for testing |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
-Zi Hao Tan | Will work on acceptance tests | N/A |
+Zi Hao Tan | Will work on acceptance tests for all user stories | Brought up concerns about user stories and core features for the project. Wanted clarification |
+
+
+## Meeting 9, March 11
+**Meeting Date/Time:** Friday March 11, 12:30 pm (Around 15 minutes)
+
+**Meeting Purpose:**
+ - Following up on the tasks that were given to each member and clarifying any doubts/troubles
+
+**Note Taker:** Sabari Krishna
+
+#### Items to discuss
+ - Following up on the tasks that were given for each members
+ - Clarify any doubts/troubles of each members
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Following up on each member and how there tasks have been progressing | Aiming to finish most of the coding part of the project for this spirnt |
+Julian Aloise | N/A | N/A |
+Michael Djabauri | Explaining how he will proceed to implement the cart | N/A |
+Matthew Faigan |  Decided to use supertest for the testing part of the project | He used supertest during his internship and is very familiar with this software. Will work on the weekend and throughout next week |
+Sabari Krishna Orakkan | Will work on handling the github page and arranging the documents/meetings in the way as discussed by TA in tutorials | N/A |
+Siming Shen | N/A  | N/A |
+Zi Hao Tan | Will work the acceptance test for all user stories | Will take into consideration the feedback from sprint 2 about acceptance testing and will make sure to do them as told by the TA |
+
+
+
+## Meeting 10, March 16
+**Meeting Date/Time:**  March 11, 12:30 pm (Around 15 minutes)
+
+**Meeting Purpose:**
+ - Following up on the tasks that were given to each member and clarifying any doubts/troubles
+
+**Note Taker:** Sabari Krishna
+
+#### Items to discuss
+ - Following up on the tasks that were given for each members
+ - Clarify any doubts/troubles of each members
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Following up on each member and how there tasks have been progressing | Aiming to finish most of the coding part of the project for this spirnt |
+Julian Aloise | N/A | N/A |
+Michael Djabauri | Explaining how he will proceed to implement the cart | N/A |
+Matthew Faigan |  Decided to use supertest for the testing part of the project | He used supertest during his internship and is very familiar with this software. Will work on the weekend and throughout next week |
+Sabari Krishna Orakkan | Will work on handling the github page and arranging the documents/meetings in the way as discussed by TA in tutorials | N/A |
+Siming Shen | N/A  | N/A |
+Zi Hao Tan | Will work the acceptance test for all user stories | Will take into consideration the feedback from sprint 2 about acceptance testing and will make sure to do them as told by the TA |
+
+
 
