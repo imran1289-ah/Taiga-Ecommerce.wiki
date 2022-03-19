@@ -65,7 +65,7 @@ Julian Aloise | N/A | N/A |
 Michael Djabauri | Explaining how he will proceed to implement the cart | N/A |
 Matthew Faigan |  Decided to use supertest for the testing part of the project | He used supertest during his internship and is very familiar with this software. Will work on the weekend and throughout next week |
 Sabari Krishna Orakkan | Will work on handling the github page and arranging the documents/meetings in the way as discussed by TA in tutorials | N/A |
-Siming Shen | N/A  | N/A |
+Siming Shen | Interested in working on the testing with Mathew  | N/A |
 Zi Hao Tan | Will work the acceptance test for all user stories | Will take into consideration the feedback from sprint 2 about acceptance testing and will make sure to do them as told by the TA |
 
 
