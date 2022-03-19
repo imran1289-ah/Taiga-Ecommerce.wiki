@@ -1,3 +1,4 @@
+# Sprint 2 meetings
 ## Meeting 3, Feb 1
 **Meeting Date/Time:** Tuesday February 1, 11:30 am
 
@@ -116,4 +117,22 @@ Zi Hao Tan | Will work on product pages (front-end) | Work in progress. |
 
 #### Other Notes & Information
  - Discussed Sprint 1 with TA (Shwetha)
+
+# Acceptance test for user story 1 and user story 2
+Acceptance test suites
+
+User Story #1:
+
+- When a customer registers, we need to check that the customer should register by filling all the required fields. If the customer is registered successfully, a successful registration message should show.
+- When a customer registers, we need to verify that their email entered for the registration is valid (@). If the email is not valid, the customer should not be able to create a new account and an error message should be displayed.
+- When a customer registers, we need to verify that their email has not been already used by another existing account. If the email has already been used, the customer should not be able to create a new account with an existing email and an error message should be displayed.
+- When a customer logins, we need to verify that their email and password are correct. The two elements should be the same ones as entered by the customer when he creates a new account. If one of the elements are wrong, the customer should not be able to log in and an error message should be displayed.
+
+User Story #2:
+- When a seller registers, we need to check that the seller should register by filling all the required fields. If the seller is registered successfully, a successful registration message should show.
+- When a seller registers, we need to verify that their email entered for the registration is valid (@). If the email is not valid, the seller should not be able to create a new account and an error message should be displayed.
+- When a seller registers, we need to verify that their email has not been already used by another existing account. If the email has already been used, the seller should not be able to create a new account with an existing email and an error message should be displayed.
+- When a seller logins, we need to verify that their email and password are correct. The two elements should be the same ones as entered by the seller when he creates a new account. If one of the elements are wrong, the seller should not be able to log in and an error message should be displayed.
+- When a seller logins, we need to verify that he is a seller by checking if their account is a type of seller. If the user is logged in as a seller, he should be able to see the add/edit/delete product form and the account type should be displayed.
+
 
