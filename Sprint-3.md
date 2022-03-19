@@ -227,5 +227,95 @@ version of the product.
 
 
 
+User story#3 - As an administrator, I want to be able to add/delete/modify an
+account because I want to be able to maintain the website.
+
+Positive case 1
+1. The administrator clicks ‘Login’ button.
+2. Login form appears.
+3. Administrator enters correct information and clicks ‘Login’ button.
+4. ‘Manage profiles’ button appears.
+5. The administrator clicks ‘Manage profiles’ button.
+6. The list of profiles of the website appears with their button ‘Delete’ and ‘Modify’.
+7. The administrator clicks ‘Add user’ button.
+8. Add user form appears.
+9. Administrator enters correct information and clicks ‘Add user’ button.
+10. The list of profiles of the website updates. It contains the new added user with
+‘Delete’ and ‘Modify’ button.
+
+Positive case 2
+1. The administrator clicks ‘Login’ button.
+2. Login form appears.
+3. Administrator enters correct information and clicks ‘Login’ button.
+4. ‘Manage profiles’ button appears.
+5. The administrator clicks ‘Manage profiles’ button.
+6. The list of profiles of the website appears with their button ‘Delete’ and ‘Modify’.
+7. The administrator clicks ‘Delete’ button of one of the users.
+8. The list of profiles of the website updates with one less user.
+
+
+Positive case 3
+1. The administrator clicks ‘Login’ button.
+2. Login form appears.
+3. Administrator enters correct information and clicks ‘Login’ button.
+4. ‘Manage profiles’ button appears.
+5. The administrator clicks ‘Manage profiles’ button.
+6. The list of profiles of the website appears with their button ‘Delete’ and ‘Modify’.
+7. The administrator clicks ‘Modify’ button of one of the users.
+8. Modify user form appears.
+9. Administrator enters correct information and clicks ‘Modify user’ button.
+10. The list of profiles of the website updates. It contains the modified information of the user.
+
+Negative case 1
+1. The administrator clicks ‘Login’ button.
+2. Login form appears.
+3. Administrator enters correct information and clicks ‘Login’ button.
+4. ‘Manage profiles’ button appears.
+5. The administrator clicks ‘Manage profiles’ button.
+6. The list of profiles of the website appears with their button ‘Delete’ and ‘Modify’.
+7. The administrator clicks ‘Add user’ button.
+8. Add user form appears.
+9. Administrator enters correct information and clicks ‘Add user’ button.
+10. The list of profiles of the website does not update. It does not contain the new added with ‘Delete’ and ‘Modify’ button.
+
+Negative case 2
+1. The administrator clicks ‘Login’ button.
+2. Login form appears.
+3. Administrator enters correct information and clicks ‘Login’ button.
+4. ‘Manage profiles’ button appears.
+5. The administrator clicks ‘Manage profiles’ button.
+6. The list of profiles of the website appears with their button ‘Delete’ and ‘Modify’.
+7. The administrator clicks ‘Delete’ button of one of the users.
+8. The list of profiles of the website does not updated with one less user.
+
+Negative case 3
+1. The administrator clicks ‘Login’ button.
+2. Login form appears.
+3. Administrator enters correct information and clicks ‘Login’ button.
+4. ‘Manage profiles’ button appears.
+5. The administrator clicks ‘Manage profiles’ button.
+6. The list of profiles of the website appears with their button ‘Delete’ and ‘Modify’.
+7. The administrator clicks ‘Modify’ button of one of the users.
+8. Modify user form appears.
+9. Administrator enters correct information and clicks ‘Modify user’ button.
+10. The list of profiles of the website does not update. It does not contain the modified information of the user.
+
+
+User story#4 - As a customer, I want to be able to to filter the products by their
+categories and/or prices because I want to be able to browse for a specific product.
+
+Positive case
+1. The customer clicks ‘Filter’ button.
+2. Filter form appears.
+3. The customers enters valid filtering information and clicks ‘Filter’ button.
+4. The list of available products is filtered matching the information entered previously.
+
+Negative case
+1. The customer clicks ‘Filter’ button.
+2. Filter form appears.
+3. The customers enters invalid filtering information and clicks ‘Filter’ button.
+4. An error message is displayed.
+
+
 
 
