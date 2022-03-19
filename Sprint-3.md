@@ -95,3 +95,29 @@ Zi Hao Tan | Showing a document containing all the acceptance tests for each use
 
 
 
+
+## Meeting 11, March 18
+**Meeting Date/Time:**  Friday March 18, 12:15 am (Around 25 minutes)
+
+**Meeting Purpose:**
+ - Check the rubric of sprint 3 and see if everything has been completed
+
+**Note Taker:** Imran Ahmed
+
+#### Items to discuss
+ - Look at the rubric and see what is missing. 
+ - Prepare on what to do for sprint 4. 
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Looking at the rubric and seeing if everything has been completed and none is missing. | Will have to represent the risks and story points as issues. Will have to move every documentations in the wiki side |
+Julian Aloise | N/A | N/A |
+Michael Djabauri | Will work on the managing profile for next sprint and implement a order history for users | Created issues for the coding part of sprint 4 |
+Matthew Faigan | Made progress on the testing part for Sprint 3 | Wanted to clarify which user stories were done so that he could implement the automated tests |
+Sabari Krishna Orakkan | N/A | N/A |
+Siming Shen | N/A  | N/A |
+Zi Hao Tan | N/A | N/A |
+
+
+
