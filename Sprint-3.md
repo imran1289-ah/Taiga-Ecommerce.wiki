@@ -112,7 +112,7 @@ Zi Hao Tan | Showing a document containing all the acceptance tests for each use
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Looking at the rubric and seeing if everything has been completed and none is missing. | Will have to represent the risks and story points as issues. Will have to move every documentations in the wiki side |
+Imran Ahmed | Looking at the rubric and seeing if everything has been completed and none is missing. Will work on user story 3 | Will have to represent the risks and story points as issues. Will have to move every documentations in the wiki side |
 Julian Aloise | N/A | N/A |
 Michael Djabauri | Will work on the managing profile for next sprint and implement a order history for users | Created issues for the coding part of sprint 4 |
 Matthew Faigan | Made progress on the testing part for Sprint 3 | Wanted to clarify which user stories were done so that he could implement the automated tests |
