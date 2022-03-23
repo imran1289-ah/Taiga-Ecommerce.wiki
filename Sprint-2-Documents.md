@@ -31,6 +31,7 @@ Database objects
 Using MongoDB
 
 API
+
  /users
 
     - /login: login to existing account
@@ -85,6 +86,7 @@ API
     POST {user id, credit card #, address}
 
  /admin
+
     - /orders: list all orders, admin only
         GET with optional query param ?userid="" to filter by user, ?shipped=true or ?shipped=false to filter by shipped status
         Returns [order history] (filtered as needed)
