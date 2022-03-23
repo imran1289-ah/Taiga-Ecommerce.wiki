@@ -32,6 +32,7 @@ Using MongoDB
 
 API
  /users
+
     - /login: login to existing account
         POST {email, password}
 
@@ -54,6 +55,7 @@ API
         Returns [{product, total quantity sold}]
 
  /products
+
     - /create: create new product listing as seller or admin
         POST {name, description, price, image, initial stock, categories}
 
@@ -68,6 +70,7 @@ API
         UPDATE {name, desc, price, image, stock, categories}
 
  /cart
+
     - /add: add to cart for logged in user
         POST {id, quantity}
 
