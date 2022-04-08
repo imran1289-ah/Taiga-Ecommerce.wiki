@@ -1,4 +1,4 @@
-Acceptance test
+# Acceptance testing for all user stories
 
 User story#1 - As a customer, I want to be able to create an account and/or log in into an existing account because I want to be able to shop for products.
 
