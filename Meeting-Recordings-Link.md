@@ -1,3 +1,3 @@
-# Meeting recordings links
+# Meeting recordings link
 
 https://drive.google.com/drive/folders/1v_gOuzRHK80omXASD5_IUeZuCbTrKEas?usp=sharing
