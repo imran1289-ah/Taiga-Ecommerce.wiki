@@ -352,27 +352,28 @@ Zi Hao Tan | Will work on acceptance testing of additional user story/documentat
 
 
 
-## Meeting 13, April 8
+## Meeting 14, April 8
 **Meeting Date/Time:** Friday April 8, 12:15 pm
 
 **Meeting Purpose:**
 - Revisit the rubric
 - Finalizing all requirements
+- Project presentation
 
 **Note Taker:** Zi Hao Tan
 
 #### Items to discuss
- - Discussed if any issues/troubles occurred
- - Assign tasks to members for Sprint 4
+ - Assign project presentation topics
+ - Final check on sprint 4 rubric and requirements
 
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will work on User story 3 and 4. | Work in progress. |
+Imran Ahmed | Will present a user story. | Work in progress. |
 Julian Aloise | N/A | N/A |
-Michael Djabauri | Will work on User story 5 | Work in progress. |
-Matthew Faigan |  Will work on testing and integration | Work in progress. |
+Michael Djabauri | Will present the purpose and the front-end framework | Work in progress. |
+Matthew Faigan |  Will present the architecture and the back-end framework | Work in progress. |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
-Zi Hao Tan | Will work on acceptance testing of additional user story/documentation | Work in progress. |
+Zi Hao Tan | Will present learned lessons and summary/conclusion | Work in progress. |
   
