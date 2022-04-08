@@ -175,6 +175,7 @@ Negative case 1
 4. An error message is displayed.
 
 User story #5 - As a customer or seller, I want to be able to manage my profile because I would like to update certain credentials if needed.
+
 Positive case 1
 1. The customer or the seller clicks the ‘Manage my profile’.
 2. The list of information of the customer or the seller appears with buttons ’Edit’ and ‘Change password’.
