@@ -2,13 +2,13 @@
 
 User story#1 - As a customer, I want to be able to create an account and/or log in into an existing account because I want to be able to shop for products.
 
-Positive case 1
+Positive case
 1. The customer clicks ‘Login’ button.
 2. Login form appears.
 3. The customer enters correct information and clicks ‘Login’ button.
 4.  The customer clicks on their desired category.
 5. A list of available products related to the clicked category and their description is shown.
-Negative case 1
+Negative case
 1. The customer clicks ‘Login’ button.
 2. Login form appears.
 3. The customer enters incorrect information and clicks ‘Login’ button.
