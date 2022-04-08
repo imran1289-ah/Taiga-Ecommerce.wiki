@@ -79,13 +79,14 @@ Zi Hao Tan | Will present learned lessons and summary/conclusion | Work in progr
 
 User story#1 - As a customer, I want to be able to create an account and/or log in into an existing account because I want to be able to shop for products.
 
-Positive case 1
+Positive case
 1. The customer clicks ‘Login’ button.
 2. Login form appears.
 3. The customer enters correct information and clicks ‘Login’ button.
 4.  The customer clicks on their desired category.
 5. A list of available products related to the clicked category and their description is shown.
-Negative case 1
+
+Negative case
 1. The customer clicks ‘Login’ button.
 2. Login form appears.
 3. The customer enters incorrect information and clicks ‘Login’ button.
@@ -239,13 +240,13 @@ Negative case 3
 
 User story#4 - As a customer, I want to be able to to filter the products by their categories and/or prices because I want to be able to browse for a specific product.
 
-Positive case 1
+Positive case
 1. The customer clicks ‘Filter’ button.
 2. Filter form appears.
 3. The customers enters valid filtering information and clicks ‘Filter’ button.
 4. The list of available products is filtered matching the information entered previously.
 
-Negative case 1
+Negative case
 1. The customer clicks ‘Filter’ button.
 2. Filter form appears.
 3. The customers enters invalid filtering information and clicks ‘Filter’ button.
