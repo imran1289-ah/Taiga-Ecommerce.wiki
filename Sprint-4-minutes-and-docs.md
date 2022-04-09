@@ -22,9 +22,32 @@ Siming Shen | N/A  | N/A |
 Zi Hao Tan | Will work on acceptance testing of additional user stories | Will add the acceptance testing on the wiki |
 
 
+## Meeting 13, March 30
+**Meeting Date/Time:** Wednesday March 30, 10:00 pm
+
+**Meeting Purpose:**
+ - Breakdown the coding tasks to do for Sprint 4
+
+**Note Taker:** Imran Ahmed
+
+#### Items to discuss
+  - Assign coding tasks to members for Sprint 4
+
+#### Work and Progress
+ Who|Item| Notes |
+---- | ---- | ---- |
+Imran Ahmed | Completed coding implementation of user story 3 and user story 4 | Will start working on group report and presentation |
+Julian Aloise | N/A | N/A |
+Michael Djabauri | Started working on the managing profile of users and order history. Also worked on making code cleaner | Fixed some bugs of previous features.  |
+Matthew Faigan | Decided the tool to use for static analysis for bugs for the project and will write the code for it | Work in progress |
+Sabari Krishna Orakkan | N/A | N/A |
+Siming Shen | N/A  | N/A |
+Zi Hao Tan | Will take care of cleaning up the Github repository | Work in progress |
 
 
-## Meeting 13, April 1
+
+
+## Meeting 14, April 1
 **Meeting Date/Time:** Friday April 1, 10:30 pm
 
 **Meeting Purpose:**
@@ -50,7 +73,7 @@ Zi Hao Tan | Will work on acceptance testing part of the group report. | Will st
 
 
 
-## Meeting 14, April 8
+## Meeting 15, April 8
 **Meeting Date/Time:** Friday April 8, 10:00 pm
 
 **Meeting Purpose:**
