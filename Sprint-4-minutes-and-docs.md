@@ -51,29 +51,33 @@ Zi Hao Tan | Will work on acceptance testing part of the group report. | Will st
 
 
 ## Meeting 14, April 8
-**Meeting Date/Time:** Friday April 8, 12:15 pm
+**Meeting Date/Time:** Friday April 8, 10:00 pm
 
 **Meeting Purpose:**
 - Revisit the rubric
-- Finalizing all requirements
-- Project presentation
+- Finalizing all requirements for Sprint 4
+- Work on Project presentation and recording
+- Work on Group report
+
 
 **Note Taker:** Zi Hao Tan
 
 #### Items to discuss
  - Assign project presentation topics
  - Final check on sprint 4 rubric and requirements
+ - Start working on the group report
+ - How recordings will be done
 
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will present a user story. | Work in progress. |
+Imran Ahmed | Will present a user story 2 for the presentation. Will be responsible of editing the presentation video. Finalizing the story point section in group report | Set deadlines for every members to submit recordings of their part and finalize PowerPoint content |
 Julian Aloise | N/A | N/A |
-Michael Djabauri | Will present the purpose and the front-end framework | Work in progress. |
-Matthew Faigan |  Will present the architecture and the back-end framework | Work in progress. |
+Michael Djabauri | Will present the purpose and the front-end framework, Also has worked on the group report | Work in progress. |
+Matthew Faigan |  Will present the architecture and the back-end framework | Stared working on the architecture using draw.io |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
-Zi Hao Tan | Will present learned lessons and summary/conclusion | Work in progress. |
+Zi Hao Tan | Will present learned lessons and summary/conclusion. Will also finalize the powerpoint presentation and add any necessary designs to it | Work in progress. |
 
 # Acceptance testing for all user stories
 
