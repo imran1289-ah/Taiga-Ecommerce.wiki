@@ -65,7 +65,7 @@ Zi Hao Tan | Will take care of cleaning up the Github repository | Work in progr
 Imran Ahmed | Will work on story points of each iteration in the group report | Work in progress |
 Julian Aloise | N/A | N/A |
 Michael Djabauri | Will work on Project Summary, Infrastructure section  | Will start working on it by next week |
-Matthew Faigan |  Will work on testing and integration part of the report, will also work on the static analysis | Has started making research on the static analysis tool that will be used for this project |
+Matthew Faigan |  Will work on testing and integration part of the report, will also work on the static analysis. Also will work on the architecture of the website | Has started making research on the static analysis tool that will be used for this project |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
 Zi Hao Tan | Will work on acceptance testing part of the group report. | Will start working on it by the following weeks |
@@ -94,7 +94,7 @@ Zi Hao Tan | Will work on acceptance testing part of the group report. | Will st
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will present a user story 2 for the presentation. Will be responsible of editing the presentation video. Finalizing the story point section in group report | Set deadlines for every members to submit recordings of their part and finalize PowerPoint content |
+Imran Ahmed | Will present a user story 2 for the presentation. Will be responsible of editing the presentation video. Finalized the story point section in group report | Set deadlines for every members to submit recordings of their part and finalize PowerPoint content |
 Julian Aloise | N/A | N/A |
 Michael Djabauri | Will present the purpose and the front-end framework, Also has worked on the group report | Work in progress. |
 Matthew Faigan |  Will present the architecture and the back-end framework | Stared working on the architecture using draw.io |
