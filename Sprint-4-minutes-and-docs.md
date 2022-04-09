@@ -64,7 +64,7 @@ Zi Hao Tan | Will take care of cleaning up the Github repository | Work in progr
 ---- | ---- | ---- |
 Imran Ahmed | Will work on story points of each iteration in the group report | Work in progress |
 Julian Aloise | N/A | N/A |
-Michael Djabauri | Will work on Project Purpose, Framework used and why  | Will start working on it by next week |
+Michael Djabauri | Will work on Project Summary, Infrastructure section  | Will start working on it by next week |
 Matthew Faigan |  Will work on testing and integration part of the report, will also work on the static analysis | Has started making research on the static analysis tool that will be used for this project |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
