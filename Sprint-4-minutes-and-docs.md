@@ -3,49 +3,49 @@
 
 **Meeting Purpose:**
  - Breakdown the tasks to do for Sprint 4
+ - Matthew to show a Demo Of Unit Testing and Continious Integration
 
 **Note Taker:** Zi Hao Tan
 
 #### Items to discuss
- - Discussed if any issues/troubles occurred
- - Assign tasks to members for Sprint 4
+  - Assign tasks to members for Sprint 4
 
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will work on User story 3 and 4. | Work in progress. |
+Imran Ahmed | Will work on User story 3 and 4. | Will start and finalize both user story by next week |
 Julian Aloise | N/A | N/A |
-Michael Djabauri | Will work on User story 5 | N/A |
-Matthew Faigan |  Will work on testing and integration | N/A |
+Michael Djabauri | Will work on User story 5 | Will add a order history for users. |
+Matthew Faigan |  Will continue working on unit testing for remaining user stories | Showed a demo of unit testing for user story 1 and user story 2 |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
-Zi Hao Tan | Will work on acceptance testing of additional user story/documentation | N/A |
+Zi Hao Tan | Will work on acceptance testing of additional user stories | Will add the acceptance testing on the wiki |
 
 
 
 
 ## Meeting 13, April 1
-**Meeting Date/Time:** Friday April 1, 12:15 pm
+**Meeting Date/Time:** Friday April 1, 10:30 pm
 
 **Meeting Purpose:**
-- Discussed if any issues/troubles occurred for sprint 4 tasks
+- Discussed about final report and presentation
 
 **Note Taker:** Zi Hao Tan
 
 #### Items to discuss
- - Discussed if any issues/troubles occurred
- - Assign tasks to members for Sprint 4
+ - Discussed if recording or live presentation will be done
+ - Planning on breaking down the task for group report
 
 #### Work and Progress
  Who|Item| Notes |
 ---- | ---- | ---- |
-Imran Ahmed | Will work on User story 3 and 4. | Work in progress. |
+Imran Ahmed | Will work on story points of each iteration in the group report | Work in progress |
 Julian Aloise | N/A | N/A |
-Michael Djabauri | Will work on User story 5 | Work in progress. |
-Matthew Faigan |  Will work on testing and integration | Work in progress. |
+Michael Djabauri | Will work on Project Purpose, Framework used and why  | Will start working on it by next week |
+Matthew Faigan |  Will work on testing and integration part of the report, will also work on the static analysis | Has started making research on the static analysis tool that will be used for this project |
 Sabari Krishna Orakkan | N/A | N/A |
 Siming Shen | N/A  | N/A |
-Zi Hao Tan | Will work on acceptance testing of additional user story/documentation | Work in progress. |
+Zi Hao Tan | Will work on acceptance testing part of the group report. | Will start working on it by the following weeks |
 
 
 
