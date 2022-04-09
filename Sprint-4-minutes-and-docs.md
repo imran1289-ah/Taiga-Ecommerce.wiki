@@ -26,12 +26,12 @@ Zi Hao Tan | Will work on acceptance testing of additional user stories | Will a
 **Meeting Date/Time:** Wednesday March 30, 10:00 pm
 
 **Meeting Purpose:**
- - Breakdown the coding tasks to do for Sprint 4
+ - an Update/Follow up on the coding tasks given for members to do for Sprint 4
 
 **Note Taker:** Imran Ahmed
 
 #### Items to discuss
-  - Assign coding tasks to members for Sprint 4
+  - Seeing if there are any issues/troubles with the coding tasks for each memebers
 
 #### Work and Progress
  Who|Item| Notes |
