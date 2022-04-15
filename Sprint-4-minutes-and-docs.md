@@ -330,3 +330,7 @@ Negative case 2
 9. Login form appears.
 10. The customer or the seller inputs new password with unchanged email.
 11. The customer or the seller cannot login.
+
+# Screenshot of successful test run
+
+![image](https://user-images.githubusercontent.com/16440618/163512736-0d9fd939-ad51-4100-b3c8-ca15134e9bde.png)
